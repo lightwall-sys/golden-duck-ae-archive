@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "state": "healthy-no-change",
-  "checkedAt": "2026-12-08T15:33:25.798Z",
+  "state": "updated",
+  "checkedAt": "2026-12-09T01:52:58.963Z",
   "previousPostCount": 198,
-  "capturedPostCount": 198,
-  "postCount": 197,
+  "capturedPostCount": 199,
+  "postCount": 198,
   "duplicateCount": 1,
-  "fullCopyCount": 197,
+  "fullCopyCount": 198,
   "metadataOnlyCount": 1,
-  "newPostCount": 0,
+  "newPostCount": 1,
   "warnings": [
     "Some posts have no recoverable image. Their archive records were retained.",
     "At least one historical post was already unavailable before this archive was created.",
@@ -23,14 +23,14 @@
     },
     "bloggerLabel": {
       "ok": true,
-      "count": 176,
+      "count": 177,
       "pages": 2,
-      "reportedTotal": 176,
+      "reportedTotal": 177,
       "complete": true
     },
     "recentAuthorScan": {
       "ok": true,
-      "count": 23,
+      "count": 24,
       "pages": 3
     }
   }

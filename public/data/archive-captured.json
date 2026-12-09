@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T15:33:25.798Z",
+  "generatedAt": "2026-12-09T01:52:58.963Z",
   "archiveState": "last-known-good",
-  "postCount": 198,
-  "capturedPostCount": 198,
+  "postCount": 199,
+  "capturedPostCount": 199,
   "duplicateCount": 1,
-  "fullCopyCount": 197,
+  "fullCopyCount": 198,
   "metadataOnlyCount": 1,
-  "newestPostDate": "2026-11-09",
+  "newestPostDate": "2026-12-09",
   "goldenDuckArchiveUrl": "https://golden-duck.co.uk/julia-ae-archive",
   "sourceBlogUrl": "https://authorselectric.blogspot.com",
   "downloadUrl": "https://github.com/lightwall-sys/golden-duck-ae-archive/releases/latest/download/julia-jones-authors-electric-archive.zip",
@@ -25,18 +25,63 @@
     },
     "bloggerLabel": {
       "ok": true,
-      "count": 176,
+      "count": 177,
       "pages": 2,
-      "reportedTotal": 176,
+      "reportedTotal": 177,
       "complete": true
     },
     "recentAuthorScan": {
       "ok": true,
-      "count": 23,
+      "count": 24,
       "pages": 3
     }
   },
   "posts": [
+    {
+      "id": "368015971048034239",
+      "title": "The Scantlings of Local History: Kings of Pin Mill by Sarah Curtis",
+      "originalTitle": "The Scantlings of Local History: Kings of Pin Mill by Sarah Curtis",
+      "published": "2026-12-09",
+      "year": 2026,
+      "month": 12,
+      "day": 9,
+      "url": "https://authorselectric.blogspot.com/2026/12/the-scantlings-of-local-history-kings.html",
+      "originalUrl": "https://authorselectric.blogspot.com/2026/12/the-scantlings-of-local-history-kings.html",
+      "archiveUrl": "https://lightwall-sys.github.io/golden-duck-ae-archive/posts/2026/12/the-scantlings-of-local-history-kings/",
+      "image": "https://lightwall-sys.github.io/golden-duck-ae-archive/media/368015971048034239/1d6581e20b8a6e08ddaf.png",
+      "originalImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFNGWo0MfEKAEmUhqGFbxFBQNcKu3luG2t7JFku407xK512rYMBrAH_qkhGQVUnw502y021k3s4VRpvrQXd5iBt8jgl7DVCgvx7opOSpuhcKwvtaF6xm7a74Cy5VKP0ivjjpjFX50oFuh-sNZAMT0nAytSHr5LglmodJ2UKB5wfVTpNoZQvoZ2JoPoA7D-/s320/9781899262724.png",
+      "imageAlt": "The Scantlings of Local History: Kings of Pin Mill by Sarah Curtis",
+      "excerpt": "Kings of Pin Mill , publication date 10.9.2026 Asked for a cover quote for Golden Duck’s most recent publication Kings of Pin Mill:six generations of Suffolk Boatbuilders and Mariners, Yachting Monthly’ s Dick Durham wrote, ‘ More than just a book about a boatyard, Kings of Pin Mill covers the scantlings of social history. Had…",
+      "status": "available",
+      "note": "",
+      "authors": [
+        "julia jones"
+      ],
+      "labels": [
+        "Alan Buchanan",
+        "Arthur Ransome",
+        "Dick Durham",
+        "Gus Curtis",
+        "Harry King",
+        "Julia Jones",
+        "Lucy Harris",
+        "Matt Lis",
+        "Norman King",
+        "Sarah Curtis",
+        "Thomas Hardy"
+      ],
+      "updated": "2026-12-09",
+      "sources": [
+        "blogger-label",
+        "blogger-recent-author-scan"
+      ],
+      "revisionHash": "59139671987d90640cf80acc607e0c19e1ceb17c681eb3bd40a8893b7879c5b7",
+      "preservationStatus": "full",
+      "mirroredAt": "2026-12-09T01:53:05.218Z",
+      "display": true,
+      "duplicateOf": "",
+      "duplicateReason": ""
+    },
     {
       "id": "2233866788208167133",
       "title": "Singing St Nicolas",
@@ -8737,5 +8782,5 @@
       "revisionHash": "5a2796e3f737d2e63d23e8f5c2fb012c6bcdf19cfd084341cb2a6cd6d3c15cc4"
     }
   ],
-  "publicPostCount": 197
+  "publicPostCount": 198
 }
