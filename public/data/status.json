@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "state": "updated",
-  "checkedAt": "2026-12-09T01:52:58.963Z",
-  "previousPostCount": 198,
+  "checkedAt": "2026-12-09T17:57:29.372Z",
+  "previousPostCount": 199,
   "capturedPostCount": 199,
   "postCount": 198,
   "duplicateCount": 1,
   "fullCopyCount": 198,
   "metadataOnlyCount": 1,
-  "newPostCount": 1,
+  "newPostCount": 0,
   "warnings": [
     "Some posts have no recoverable image. Their archive records were retained.",
     "At least one historical post was already unavailable before this archive was created.",
