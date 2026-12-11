@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T08:51:24.473Z",
+  "generatedAt": "2026-12-11T05:55:28.455Z",
   "archiveState": "last-known-good",
   "postCount": 199,
   "capturedPostCount": 199,
@@ -70,16 +70,16 @@
         "Sarah Curtis",
         "Thomas Hardy"
       ],
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "sources": [
         "blogger-label",
         "blogger-recent-author-scan",
         "existing-archive",
         "preserved-raw-fallback"
       ],
-      "revisionHash": "a42a5472da00d638901849b759e8d270c6fd68e78c7a7b2117122ce6bb1cfe7e",
+      "revisionHash": "15d6a0bb78206354e381e1c1917a71806da61752afda99ace7f5ab6d5c6679a5",
       "preservationStatus": "full",
-      "mirroredAt": "2026-12-09T17:57:33.186Z",
+      "mirroredAt": "2026-12-11T05:55:31.479Z",
       "display": true,
       "duplicateOf": "",
       "duplicateReason": ""
